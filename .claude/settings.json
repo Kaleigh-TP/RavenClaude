@@ -2,13 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "model": "claude-opus-4-8",
   "permissions": {
-    "allow": [
-      "mcp__Gmail__get_thread",
-      "mcp__Gmail__search_threads",
-      "mcp__Gmail__create_draft",
-      "mcp__Gmail__label_thread",
-      "mcp__Gmail__create_label"
-    ],
+    "allow": [],
     "deny": [
       "Bash(rm -rf:*)",
       "Bash(git push --force:*)",
